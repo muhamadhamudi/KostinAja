@@ -1,0 +1,4 @@
+{"name":"kospilot","private":true,"type":"module",
+"scripts":{"dev":"next dev --webpack","build":"next build","start":"next start","test":"node --test","agent":"node --env-file=.env.agent agent-service/server.js"},
+"dependencies":{"@supabase/supabase-js":"^2","next":"^16","react":"^19","react-dom":"^19"},
+"engines":{"node":">=20.9"}}
