@@ -9,7 +9,9 @@ Salin dan sesuaikan ke Surat Pernyataan Orisinalitas, Proposal Teknis, dan slide
 
 **AI sebagai alat bantu pengembangan**
 - Claude (Anthropic): [uraikan: kerangka awal kode, skema database, dokumen perancangan, perbaikan *bug*, dan tampilan].
+- Claude (Anthropic), perbaikan antarmuka: navigasi HP, tata letak halaman Perintah Kocin, perapian teks jawaban, dan pemutar video animasi.
 - Google Stitch: rancangan antarmuka.
+- [Alat pembuat video animasi Kocin].
 - [Alat pembuat gambar maskot Kocin, bila ada].
 - Bagian yang ditulis atau diubah sendiri oleh tim: [isi].
 

@@ -22,7 +22,6 @@ export default function AppShell({ children }) {
     </aside>
     <div className="body">
       <header className="bar">
-        <a href="#menu" className="icon menu-btn" aria-label="Buka menu"><Ms n="menu" /></a>
         <Link href="/" className="logo mini"><img src="/kocin/wave.jpg" alt="" /><b>KostinAja</b></Link>
         <span className="grow" />
         <Link href="/agen" className="btn coral hide-xs"><Ms n="auto_awesome" />Tanya Kocin</Link>

@@ -129,3 +129,60 @@ details.acct{position:relative}details.acct>summary{list-style:none;cursor:point
 @media(max-width:899px){.agent-grid{grid-template-columns:1fr}.agent-grid .stagecard{flex-direction:row;justify-content:center;padding:var(--s3)}.agent-grid .stagecard .rings{padding:4px}.agent-grid .stage{width:88px;margin:0}}
 @media(pointer:coarse){.btn,button.btn,.nav,input,select,.icon{min-height:44px}.btn-chip{min-height:40px}}
 @media(min-width:2200px){body{font-size:16px}}
+
+/* Perintah Kocin */
+.agen{display:grid;gap:var(--s4)}.agen>.card,.agen .agent-grid>.card{margin:0;border-radius:20px}
+.agen .agent-grid{grid-template-columns:minmax(230px,300px) 1fr;align-items:stretch}
+.agen .stagecard{justify-content:center;color:#FFF8EB;border-color:#6d4fa8;background:linear-gradient(#ffffff0d 1px,transparent 1px) 0 0/100% 24px,linear-gradient(90deg,#ffffff0d 1px,transparent 1px) 0 0/24px 100%,#21152f;box-shadow:0 0 32px -8px #8b5cf6aa}
+.agen .stage video,.agen .stage img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%}
+.agen .working .stage{animation:glow 1.4s ease-in-out infinite alternate}
+@keyframes glow{from{box-shadow:0 0 8px #8b5cf6}to{box-shadow:0 0 36px #ff7a66}}
+.agen textarea{width:100%}.agen .filters{flex-wrap:wrap}
+.jawab{display:grid;gap:var(--s3);line-height:1.6;max-width:75ch}.jawab p,.jawab ul{margin:0}
+.jawab ul{list-style:none;padding:0;display:grid;gap:var(--s2)}
+.jawab li{padding:10px 14px;border:var(--bw) solid var(--line);border-left:4px solid #8b5cf6;border-radius:12px;background:var(--muted)}
+.agen details{border:var(--bw) solid var(--line);border-radius:12px;padding:10px 14px;margin:var(--s2) 0}
+.agen details pre{overflow:auto;max-height:240px}
+@media(max-width:899px){.agen .agent-grid{grid-template-columns:minmax(0,1fr)}}
+/* Video intro */
+.vbox{border:0;padding:12px;border-radius:20px;background:var(--card);width:min(92vw,720px)}
+.vbox video{width:100%;max-height:70vh;border-radius:12px;margin-bottom:8px}.vbox::backdrop{background:#000b}
+/* Navbar landing di HP */
+@media(max-width:639px){
+.top-in{padding-top:8px;padding-bottom:8px}.top .logo img{width:32px;height:32px}
+.top .actions .btn{min-height:36px;padding:6px 12px;font-size:.82rem}.top .actions .btn .ms{display:none}
+.top .burger{width:36px;height:36px;min-height:36px;gap:4px}.top .burger span{width:16px;height:2px}
+.top .burger span,.mtoggle:checked~.top-in .burger span{transition:transform .25s,opacity .2s}
+.mtoggle:checked~.top-in .burger span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.mtoggle:checked~.top-in .burger span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.mnav a{animation:masuk .25s both}.mnav a:nth-child(2){animation-delay:.04s}.mnav a:nth-child(3){animation-delay:.08s}.mnav a:nth-child(4){animation-delay:.12s}.mnav a:nth-child(n+5){animation-delay:.16s}
+}
+@keyframes masuk{from{opacity:0;transform:translateY(-6px)}}
+
+/* Palet: Old Copper, Butter Yellow, Nebula, Seashell */
+:root{--surface:#F1F1F1;--card:#fff;--muted:#F7F5F0;--ink:#4A3320;--ink2:#775537;
+--line:rgba(119,85,55,.22);--primary:#FBE29D;--coral:#775537;--butter:#FBE29D;
+--mint:#C0DDDA;--sky:#C0DDDA;--peach:#F2CBA8;--lilac:#E6DACB;--stage:#FBE29D;--dot:rgba(119,85,55,.12)}
+@media(prefers-color-scheme:dark){:root{--surface:#241A12;--card:#33261A;--muted:#2B2016;
+--ink:#F1F1F1;--ink2:#C0DDDA;--line:rgba(241,241,241,.18);--dot:rgba(241,241,241,.08)}}
+.btn.coral{background:#775537;color:#FBE29D}
+.dots i,.dots.inline i{background:#775537}
+.agen .stagecard{color:#F1F1F1;border-color:#775537;box-shadow:0 0 32px -8px #C0DDDA;
+background:linear-gradient(#ffffff0d 1px,transparent 1px) 0 0/100% 24px,linear-gradient(90deg,#ffffff0d 1px,transparent 1px) 0 0/24px 100%,#4A3320}
+.agen .working .stage{animation-name:glow-palet}
+@keyframes glow-palet{from{box-shadow:0 0 8px #C0DDDA}to{box-shadow:0 0 36px #FBE29D}}
+.jawab li{border-left-color:#775537}
+
+/* Palet: Old Copper, Butter Yellow, Nebula, Seashell */
+:root{--surface:#F1F1F1;--card:#fff;--muted:#F7F5F0;--ink:#4A3320;--ink2:#775537;
+--line:rgba(119,85,55,.22);--primary:#FBE29D;--coral:#775537;--butter:#FBE29D;
+--mint:#C0DDDA;--sky:#C0DDDA;--peach:#F2CBA8;--lilac:#E6DACB;--stage:#FBE29D;--dot:rgba(119,85,55,.12)}
+@media(prefers-color-scheme:dark){:root{--surface:#241A12;--card:#33261A;--muted:#2B2016;
+--ink:#F1F1F1;--ink2:#C0DDDA;--line:rgba(241,241,241,.18);--dot:rgba(241,241,241,.08)}}
+.btn.coral{background:#775537;color:#FBE29D}
+.dots i,.dots.inline i{background:#775537}
+.agen .stagecard{color:#F1F1F1;border-color:#775537;box-shadow:0 0 32px -8px #C0DDDA;
+background:linear-gradient(#ffffff0d 1px,transparent 1px) 0 0/100% 24px,linear-gradient(90deg,#ffffff0d 1px,transparent 1px) 0 0/24px 100%,#4A3320}
+.agen .working .stage{animation-name:glow-palet}
+@keyframes glow-palet{from{box-shadow:0 0 8px #C0DDDA}to{box-shadow:0 0 36px #FBE29D}}
+.jawab li{border-left-color:#775537}

@@ -94,7 +94,7 @@ npm run dev
 - Lisensi: MIT, lihat [`LICENSE`](LICENSE).
 - Maskot Kocin dan ilustrasi: dibuat tim dengan bantuan alat AI generatif [sebutkan alatnya].
 - Desain antarmuka: dirancang dengan bantuan Google Stitch.
-- Kerangka awal kode, skema database, dan dokumen dibuat dengan bantuan Claude (Anthropic), dan diperiksa serta dipelajari oleh tim.
+- Claude (Anthropic) membantu membuat kerangka awal kode, skema database, dan dokumen, serta perbaikan antarmuka (navigasi, halaman Perintah Kocin, tampilan jawaban, dan animasi).
 - Model AI dalam aplikasi: Gemma 4 lewat Gemini API (Google).
 - *Library* dan font: lihat [`docs/LIBRARY_DAN_LISENSI.md`](docs/LIBRARY_DAN_LISENSI.md).
 - Deklarasi lengkap penggunaan AI: [`docs/DEKLARASI_AI.md`](docs/DEKLARASI_AI.md).
