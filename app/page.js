@@ -1,4 +1,6 @@
 import Link from 'next/link';
+import KocinDunia from '@/components/KocinDunia';
+import Kocin3D from '@/components/Kocin3D';
 import Reveal from '@/components/Reveal';
 import Navbar from '@/components/Navbar';
 import ConfettiButton from '@/components/ConfettiButton';
@@ -21,8 +23,8 @@ export default function Landing() {
         <div className="cta-row"><Link href="/masuk" className="btn coral"><Ms n="rocket_launch" />Coba demo</Link><ConfettiButton>Lihat animasi Kocin</ConfettiButton></div>
         <p className="muted small-note"><Ms n="lock_person" /> Kocin tidak pernah mengunci apa pun tanpa persetujuanmu.</p>
       </div>
-      <div className="hero-art"><div className="stage big float"><img src="/kocin/wave.jpg" alt="Kocin, maskot kucing berhoodie rumah, melambai sambil memegang kunci" /></div>
-        <div className="float-card float2"><b>Andi Fiktif</b><small>Tagihan Des · Rp990.000</small><span className="chip mint">Lunas</span></div></div>
+      <div className="hero-art"><div className="stage big float"><KocinDunia /></div>
+        </div>
     </section>
     <Reveal className="sec tight"><div className="badges">{badges.map(([i, t]) => <div key={t} className="badge-i"><Ms n={i} /><b>{t}</b></div>)}</div></Reveal>
     <section id="masalah" className="sec"><Reveal><span className="chip peach">Kenapa KostinAja</span><h2 className="sec-h">Masalah klasik pemilik kos, beres dalam beberapa klik</h2></Reveal>
